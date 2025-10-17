@@ -1,0 +1,32 @@
+{
+  "name": "react-websockets-base-template",
+  "description": "small template for quickstarting a project with a websockets server and a React client",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write .",
+    "build": "tsc && vite build; cd server && npm run build; cd ../",
+    "preview": "vite preview",
+    "server": "npm run build; node server/dist/index.js",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@preact/signals": "2.3.2",
+    "@preact/signals-react": "3.3.1",
+    "express": "5.1.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "socket.io": "4.8.1",
+    "socket.io-client": "4.8.1",
+    "uuid": "13.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "5.0.4",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "vite": "7.1.10"
+  }
+}
